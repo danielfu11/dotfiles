@@ -35,9 +35,9 @@ vim.api.nvim_create_autocmd('LspAttach', {
 
     local keymap = vim.keymap.set
     local opts = {
-      noremap = true,    -- prevent recursive mapping
-      silent = true,     -- don't print the command to the cli
-      buf = args.buf,    -- restrict the keymap to the local buffer number
+      noremap = true, -- prevent recursive mapping
+      silent = true,  -- don't print the command to the cli
+      buf = args.buf, -- restrict the keymap to the local buffer number
     }
 
     -- native neovim keymaps
