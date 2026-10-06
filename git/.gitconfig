@@ -43,7 +43,15 @@
   rebase = true
 [user]
 	name = Daniel Fu
-	email = danielfu97@gmail.com
+	useConfigOnly = true
+
+# different emails for different dirs, assume hard-coded dir names
+[includeIf "gitdir:~/code/work/"]
+	path = ~/.gitconfig.work
+[includeIf "gitdir:~/code/personal/"]
+	path = ~/.gitconfig.personal
+[includeIf "gitdir:~/dotfiles/"]
+	path = ~/.gitconfig.personal
 
 [alias]
 lg = "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
