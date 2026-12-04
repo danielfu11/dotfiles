@@ -8,10 +8,21 @@ return {
     priority = 1000,
     config = function()
       require("catppuccin").setup({
-        flavour = "macchiato",
+        flavour = "auto",
+        background = { light = "latte", dark = "macchiato" },
+        custom_highlights = function(colors)
+          return {
+            LspInlayHint = { fg = colors.subtext0, bg = colors.mantle },
+          }
+        end,
       })
+      vim.o.background = "dark"
       vim.cmd.colorscheme("catppuccin")
-      vim.api.nvim_set_hl(0, "LspInlayHint", { fg = "#a5adcb", bg = "#1e2030" })
+
+      -- Toggle light/dark mode
+      vim.keymap.set("n", "<leader>tt", function()
+        vim.o.background = vim.o.background == "dark" and "light" or "dark"
+      end, { desc = "Toggle light/dark" })
     end,
   },
 }
