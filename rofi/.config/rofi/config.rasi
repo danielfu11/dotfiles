@@ -1,0 +1,35 @@
+configuration {
+    drun-match-fields: "name,generic,exec,keywords";
+}
+
+* {
+    background: #24273a;
+    surface: #363a4f;
+    foreground: #cad3f5;
+    accent: #8aadf4;
+    urgent: #ed8796;
+    background-color: @background;
+    text-color: @foreground;
+}
+
+window {
+    border: 2px;
+    border-color: @accent;
+}
+
+element alternate.normal, element selected.normal, element selected.active {
+    background-color: @surface;
+}
+
+element selected.normal, element selected.active {
+    text-color: @accent;
+}
+
+element normal.urgent, element alternate.urgent, element selected.urgent {
+    text-color: @urgent;
+}
+
+element-text, element-icon {
+    background-color: transparent;
+    text-color: inherit;
+}

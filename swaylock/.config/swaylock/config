@@ -1,0 +1,4 @@
+# Image path supports environment variables and shell expansions,
+# e.g. image=$HOME/Pictures/default.png
+image=$HOME/.local/share/wallpaper/current
+scaling=fill
