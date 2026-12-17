@@ -35,12 +35,15 @@
 
 [core]
   editor = nvim
+  pager = delta
   # fsmonitor = true
   # untrackedCache = true
 [merge]
-	conflictstyle = zdiff3 
+  conflictstyle = zdiff3 
 [pull]
   rebase = true
+[interactive]
+  diffFilter = delta --color-only
 [user]
 	name = Daniel Fu
 	useConfigOnly = true
