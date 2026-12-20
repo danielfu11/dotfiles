@@ -1,0 +1,11 @@
+# External serial numbers keep identities stable across ports. Positions are logical pixels.
+
+profile work-dual-portrait {
+    output eDP-1 disable
+    output "ASUSTek COMPUTER INC VG27AQ3A T5LMAV008824" enable mode 2560x1440@144.001Hz scale 1 position 0,0 transform 90
+    output "ASUSTek COMPUTER INC VG27AQ3A T5LMAV003270" enable mode 2560x1440@144.001Hz scale 1 position 1440,0 transform 270
+}
+
+profile laptop-only {
+    output eDP-1 enable position 0,0
+}
